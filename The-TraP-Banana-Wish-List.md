@@ -47,6 +47,9 @@ An overview of the major new science feature requiring development. This does **
 7. LOFAR image QC tests: percentage of flagged data, number of baselines flagged, number of specific stations flagged, confusion noise, FoV imaged.  Confirm if required as other checks may make these redundant.
    * TraP issues: [386](https://github.com/transientskp/tkp/issues/386), [384](https://github.com/transientskp/tkp/issues/384), [383](https://github.com/transientskp/tkp/issues/383), [380](https://github.com/transientskp/tkp/issues/380), [378](https://github.com/transientskp/tkp/issues/378)
    * Banana issues: 
+8. Enable a real-time adaptive RMS check, which uses recent images to determine the optimal thresholds.
+   * TraP issues: 
+   * Banana issues: 
 
 ## Source Quality Control
 1. Distance from source extraction edge. We see a lot more false positives near image edges. **high priority**
@@ -60,6 +63,9 @@ An overview of the major new science feature requiring development. This does **
    * Banana issues: 
 4. Enable inclusion of systematic errors in fluxes. Needs very careful thinking to ensure it does not affect variability statistics.
    * TraP issues: [399](https://github.com/transientskp/tkp/issues/399)
+   * Banana issues: 
+5. Enable the source finder to use a larger analysis radius than the extraction radius to mitigate against false positives due to poor modelling of the RMS noise.
+   * TraP issues: 
    * Banana issues: 
 
 ## Variability and Lightcurves
@@ -83,3 +89,6 @@ An overview of the major new science feature requiring development. This does **
 4. Plot runcat source spectrum using averaged fluxes.
    * TraP issues: 
    * Banana issues: [74](https://github.com/transientskp/banana/issues/74)
+5. Automatically produce a postage-stamp movie around a transient source
+   * TraP issues: 
+   * Banana issues: 

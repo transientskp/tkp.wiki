@@ -1,1 +1,1 @@
-Welcome to the tkp wiki!
+# Welcome to the TraP wiki!

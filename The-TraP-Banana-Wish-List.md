@@ -4,7 +4,7 @@ An overview of the major new science feature requiring development. This does **
 
 ## Inputs
 1. Real time image input option (essential for AARTFAAC). **high priority**
-   * TraP issues: 
+   * TraP issues:  [391](https://github.com/transientskp/tkp/issues/483)
    * Banana issues:
 2. Enable input deep image to be specified. The source finder will run on this image first and then use as a user catalogue. Do not include in variability calculations but include in new source identification. **high priority**
    * TraP issues: [391](https://github.com/transientskp/tkp/issues/391)

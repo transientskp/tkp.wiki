@@ -27,16 +27,16 @@ An overview of the major new science feature requiring development. This does **
 
 ## Image Quality Control
 1. Implement the RMS and beam quality control checks for all images - not just LOFAR. **high priority**
-   * TraP issues: [412](https://github.com/transientskp/tkp/issues/412)
+   * TraP issues: [412](https://github.com/transientskp/tkp/issues/412), [512](https://github.com/transientskp/tkp/issues/512)
    * Banana issues: 
 2. Include the option to use a sigma clipping to remove bad images - rather than specifying specific RMS clips. This needs to be conducted after all the images have had RMS values checked - not suitable for real-time mode so need to keep existing method. The histogram, fitted Gaussian and thresholds are to be shown on a Banana QC page. Antonia has code used for this offline. **high priority**
-   * TraP issues: 
+   * TraP issues: [512](https://github.com/transientskp/tkp/issues/512)
    * Banana issues: [71](https://github.com/transientskp/banana/issues/71)
 3. Store the sum of sky area covered in sensitivity bins (not essential on an image by image basis). Use to create a sensitivity plot for the front page of Banana. See the code/method/plots that Antonia and Yvette made.
    * TraP issues: 
    * Banana issues: 
 4. Option to conduct sigma clipped RMS quality control check independently on different sky regions (see e.g. Dario's PanSTARRS fields where different thresholds were needed).
-   * TraP issues: 
+   * TraP issues: [512](https://github.com/transientskp/tkp/issues/512)
    * Banana issues: 
 5. Calculate the pixel mean during the RMS calculation - following the sigma clipping step. Add image quality control warning (but do not reject) if the mean of the noise is $>$0 as this can show that extended emission is not being accounted for correctly.
    * TraP issues: 

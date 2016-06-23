@@ -10,6 +10,11 @@ $ ssh -L 8089:localhost:8089 struis.science.uva.nl
 # I assume we do everything in the homefolder
 $ cd ~
 
+# soooo before you start any virtualenv creation it is important to be sure you
+# are *not* already in an active virtualenv. Please make sure you don't have
+# activated a virtualenv in this ssh session after you logged in or 
+# that you activate a virtualenv in your bash login script. You *will* run 
+# into problems later.
 
 # clone the TKP repo to get the latest code
 $ git clone https://github.com/transientskp/tkp
